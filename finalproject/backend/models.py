@@ -8,19 +8,27 @@ from sqlalchemy.orm import relationship
 from sqlalchemy.types import Date
 import enum
 
+def model_to_dict(model):
+    d = {}
+
+    for column in model.__table__.columns:
+        d[column.name] = getattr(model, column.name)
+
+    return d
+
 class JewelryType(enum.Enum):
-    Ring = 1
-    Necklace = 2
-    Charm = 3
-    Bracelet = 4
-    Earrings = 5
+    RING = "ring"
+    NECKLACE = "necklace"
+    CHARM = "charm"
+    BRACELET = "bracelet"
+    EARRINGS = "earrings"
 
 class MetalMaterial(enum.Enum):
-    SterlingSilver = 1
-    Solid14KGold = 2
-    PlatinumPlated = 3
-    GoldPlated = 4
-    TwoTone = 5
+    STERLING_SILVER = "sterling_silver"
+    SOLID_14K_GOLD = "solid_14k_gold"
+    PLATINUM_PLATED = "platinum_plated"
+    GOLD_PLATED = "gold_plated"
+    TWO_TONE = "two_tone"
 
 '''class CharmType(enum.Enum):
     Clip = 1
@@ -63,16 +71,16 @@ class User(Base):
     __tablename__ = "Users"
 
     id: Mapped[int] = mapped_column(primary_key=True, autoincrement=True)
-    username: Mapped[str] = mapped_column(String(30))
+    username: Mapped[str] = mapped_column(String(30), unique=True)
     password: Mapped[str] = mapped_column(String())
-    email: Mapped[str] = mapped_column(String())
+    email: Mapped[str] = mapped_column(String(), unique=True)
 
 class Collection(Base):
     __tablename__ = "Collections"
 
     id: Mapped[int] = mapped_column(primary_key=True, autoincrement=True)
     id_user: Mapped[int] = mapped_column(ForeignKey("Users.id"))
-    user: Mapped["User"] = relationship(back_populates="collections")
+    #user: Mapped["User"] = relationship(back_populates="collections")
 
     def __repr__(self) -> str:
          return f"Collection(id={self.id!r}, email_address={User.email_address!r})"

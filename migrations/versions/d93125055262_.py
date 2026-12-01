@@ -1,8 +1,8 @@
 """empty message
 
-Revision ID: 085cef0564cf
+Revision ID: d93125055262
 Revises: 
-Create Date: 2026-11-08 23:44:18.579878
+Create Date: 2026-11-09 14:37:28.304117
 
 """
 from typing import Sequence, Union
@@ -12,7 +12,7 @@ import sqlalchemy as sa
 
 
 # revision identifiers, used by Alembic.
-revision: str = '085cef0564cf'
+revision: str = 'd93125055262'
 down_revision: Union[str, Sequence[str], None] = None
 branch_labels: Union[str, Sequence[str], None] = None
 depends_on: Union[str, Sequence[str], None] = None
@@ -27,8 +27,8 @@ def upgrade() -> None:
     sa.Column('representative_img_filepath', sa.String(), nullable=False),
     sa.Column('price', sa.Integer(), nullable=False),
     sa.Column('release_date', sa.Date(), nullable=False),
-    sa.Column('metal_material', sa.Enum('SterlingSilver', 'Solid14KGold', 'PlatinumPlated', 'GoldPlated', 'TwoTone', name='metalmaterial'), nullable=False),
-    sa.Column('jewelry_type', sa.Enum('Ring', 'Necklace', 'Charm', 'Bracelet', 'Earrings', name='jewelrytype'), nullable=False),
+    sa.Column('metal_material', sa.Enum('STERLING_SILVER', 'SOLID_14K_GOLD', 'PLATINUM_PLATED', 'GOLD_PLATED', 'TWO_TONE', name='metalmaterial'), nullable=False),
+    sa.Column('jewelry_type', sa.Enum('RING', 'NECKLACE', 'CHARM', 'BRACELET', 'EARRINGS', name='jewelrytype'), nullable=False),
     sa.PrimaryKeyConstraint('id')
     )
     op.create_table('Users',
@@ -36,7 +36,9 @@ def upgrade() -> None:
     sa.Column('username', sa.String(length=30), nullable=False),
     sa.Column('password', sa.String(), nullable=False),
     sa.Column('email', sa.String(), nullable=False),
-    sa.PrimaryKeyConstraint('id')
+    sa.PrimaryKeyConstraint('id'),
+    sa.UniqueConstraint('email'),
+    sa.UniqueConstraint('username')
     )
     op.create_table('Collections',
     sa.Column('id', sa.Integer(), autoincrement=True, nullable=False),
