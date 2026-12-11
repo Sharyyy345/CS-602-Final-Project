@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fff9fb">
+    <title>Your account · Online Pandora Collectors</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <script src="../js/index.js" defer></script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="site-header">
+        <a class="wordmark" href="../index.html" aria-label="Online Pandora Collectors home">
+          <span class="wordmark-mark" aria-hidden="true">OPC</span>
+          <span>online pandora collectors</span>
+        </a>
+        <nav class="site-header-links" aria-label="Main navigation">
+          <a class="header-note back-link" href="./collections.html">Browse collections</a>
+          <a class="header-note back-link" href="./items.html">Browse items</a>
+          <a class="header-note back-link" href="./users.html">Find collectors</a>
+          <a class="header-note back-link" href="../index.html">Home</a>
+        </nav>
+      </header>
+
+      <div class="dashboard">
+        <section class="account-card" aria-labelledby="page-title">
+          <p class="eyebrow">ACCOUNT OVERVIEW</p>
+          <h1 id="page-title">Welcome back<span class="accent">.</span></h1>
+          <p class="intro">Here are the details associated with your account.</p>
+
+          <p id="account-status" class="status-message" role="status" aria-live="polite">
+            Checking your session…
+          </p>
+
+          <dl id="user-details" class="user-details" hidden>
+            <div class="detail-row">
+              <dt>Username</dt>
+              <dd id="username"></dd>
+            </div>
+            <div class="detail-row">
+              <dt>Account ID</dt>
+              <dd id="user-id"></dd>
+            </div>
+            <div class="detail-row">
+              <dt>Member since</dt>
+              <dd id="created-at"></dd>
+            </div>
+          </dl>
+
+          <button id="logout-button" class="button button-secondary" type="button" hidden>
+            Sign out
+          </button>
+        </section>
+
+        <section id="collections-section" class="collections-section" aria-label="Your collections" hidden>
+          <section class="collection-panel" aria-labelledby="owned-title">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">YOUR LIBRARY</p>
+                <h2 id="owned-title">Your collections</h2>
+              </div>
+              <a class="button new-collection-button" href="./new-collection.html">
+                New collection
+              </a>
+            </div>
+            <p id="owned-status" class="collection-status" role="status" aria-live="polite">
+              Loading your collections…
+            </p>
+            <ul id="owned-list" class="collection-list" hidden></ul>
+            <nav id="owned-pagination" class="collection-pagination" aria-label="Your collections pagination" hidden>
+              <button id="owned-previous" class="button button-secondary" type="button" disabled>
+                Previous
+              </button>
+              <span id="owned-page" class="pagination-page">Page 1</span>
+              <button id="owned-next" class="button button-secondary" type="button" disabled>
+                Next
+              </button>
+            </nav>
+          </section>
+
+          <section class="collection-panel" aria-labelledby="liked-title">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">SAVED FOR LATER</p>
+                <h2 id="liked-title">Liked collections</h2>
+              </div>
+            </div>
+            <p id="liked-status" class="collection-status" role="status" aria-live="polite">
+              Loading liked collections…
+            </p>
+            <ul id="liked-list" class="collection-list" hidden></ul>
+            <nav id="liked-pagination" class="collection-pagination" aria-label="Liked collections pagination" hidden>
+              <button id="liked-previous" class="button button-secondary" type="button" disabled>
+                Previous
+              </button>
+              <span id="liked-page" class="pagination-page">Page 1</span>
+              <button id="liked-next" class="button button-secondary" type="button" disabled>
+                Next
+              </button>
+            </nav>
+          </section>
+        </section>
+      </div>
+      <footer class="site-footer">A little space for what you love.</footer>
+    </main>
+  </body>
+</html>

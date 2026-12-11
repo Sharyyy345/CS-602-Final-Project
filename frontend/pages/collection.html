@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fff9fb">
+    <title>Collection details</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <script src="../js/collection.js" defer></script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="site-header">
+        <a class="wordmark" href="../index.html" aria-label="Online Pandora Collectors home">
+          <span class="wordmark-mark" aria-hidden="true">OPC</span>
+          <span>online pandora collectors</span>
+        </a>
+        <nav class="site-header-links" aria-label="Main navigation">
+          <a class="header-note back-link" href="./collections.html">Browse collections</a>
+          <a class="header-note back-link" href="./items.html">Browse items</a>
+          <a class="header-note back-link" href="./users.html">Find collectors</a>
+          <a class="header-note back-link" href="./account.html">My account</a>
+          <a class="header-note back-link" href="../index.html">Home</a>
+        </nav>
+      </header>
+
+      <div class="collection-detail">
+        <section class="collection-detail-card" aria-labelledby="collection-name">
+          <p class="eyebrow">COLLECTION DETAILS</p>
+          <p id="collection-status" class="status-message" role="status" aria-live="polite">
+            Loading collection…
+          </p>
+          <div id="collection-content" hidden>
+            <h1 id="collection-name"></h1>
+            <p id="collection-description" class="intro"></p>
+            <div class="collection-owner-actions">
+              <button id="edit-collection-button" class="button button-secondary" type="button" hidden>
+                Edit details
+              </button>
+              <button id="delete-collection-button" class="button button-danger" type="button" hidden>
+                Delete collection
+              </button>
+            </div>
+            <div class="collection-like-actions">
+              <button id="collection-like-button" class="button" type="button" disabled>
+                Checking like status…
+              </button>
+              <span id="collection-like-status" class="collection-like-status" role="status" aria-live="polite"></span>
+            </div>
+            <form id="collection-edit-form" class="collection-edit-form" hidden>
+              <label for="collection-name-input">Name</label>
+              <input id="collection-name-input" name="name" type="text" required>
+              <label for="collection-description-input">Description</label>
+              <textarea id="collection-description-input" name="description" rows="4"></textarea>
+              <p id="collection-edit-status" class="form-error" role="status" aria-live="polite"></p>
+              <div class="collection-edit-actions">
+                <button id="save-collection-button" class="button" type="submit">Save changes</button>
+                <button id="cancel-collection-edit" class="button button-secondary" type="button">
+                  Cancel
+                </button>
+              </div>
+            </form>
+            <dl class="collection-summary">
+              <div class="detail-row">
+                <dt>Likes</dt>
+                <dd id="collection-likes"></dd>
+              </div>
+              <div class="detail-row">
+                <dt>Items</dt>
+                <dd id="collection-items-count"></dd>
+              </div>
+              <div class="detail-row">
+                <dt>Total quantity</dt>
+                <dd id="collection-total-quantity"></dd>
+              </div>
+              <div class="detail-row">
+                <dt>Created</dt>
+                <dd id="collection-created"></dd>
+              </div>
+              <div class="detail-row">
+                <dt>Last updated</dt>
+                <dd id="collection-updated"></dd>
+              </div>
+            </dl>
+          </div>
+        </section>
+
+        <section class="collection-items-panel" aria-labelledby="items-title">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">INSIDE THE COLLECTION</p>
+              <h2 id="items-title">Items</h2>
+            </div>
+          </div>
+          <p id="items-status" class="collection-status" role="status" aria-live="polite">
+            Loading items…
+          </p>
+          <a id="search-items-button" class="button" href="./items.html" hidden>Search items</a>
+          <ul id="items-list" class="collection-item-list" hidden></ul>
+          <nav id="items-pagination" class="collection-pagination" aria-label="Collection items pagination" hidden>
+            <button id="items-previous" class="button button-secondary" type="button" disabled>
+              Previous
+            </button>
+            <span id="items-page" class="pagination-page">Page 1</span>
+            <button id="items-next" class="button button-secondary" type="button" disabled>
+              Next
+            </button>
+          </nav>
+        </section>
+      </div>
+
+      <footer class="site-footer">A little space for what you love.</footer>
+    </main>
+  </body>
+</html>

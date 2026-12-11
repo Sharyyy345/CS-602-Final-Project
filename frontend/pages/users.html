@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fff9fb">
+    <title>Find collectors · Online Pandora Collectors</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/users.css">
+    <script src="../js/users.js" defer></script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="site-header">
+        <a class="wordmark" href="../index.html" aria-label="Online Pandora Collectors home">
+          <span class="wordmark-mark" aria-hidden="true">OPC</span>
+          <span>online pandora collectors</span>
+        </a>
+        <nav class="site-header-links" aria-label="Main navigation">
+          <a class="header-note back-link" href="./collections.html">Browse collections</a>
+          <a class="header-note back-link" href="./items.html">Browse items</a>
+          <a class="header-note back-link" href="../index.html">Home</a>
+        </nav>
+      </header>
+
+      <div class="collection-detail">
+        <section class="collection-items-panel user-search-panel" aria-labelledby="page-title">
+          <p class="eyebrow">OUR COMMUNITY</p>
+          <h1 id="page-title">Find collectors<span class="accent">.</span></h1>
+          <p class="intro">Search community members by username and discover fellow collectors.</p>
+
+          <form id="user-search-form" class="item-search-form" role="search">
+            <label class="sr-only" for="user-search">Search usernames</label>
+            <input
+              id="user-search"
+              name="username"
+              type="search"
+              placeholder="Search usernames"
+              autocomplete="off"
+            >
+            <button id="user-search-button" class="button" type="submit">Search</button>
+          </form>
+
+          <p id="users-status" class="collection-status" role="status" aria-live="polite">
+            Loading collectors…
+          </p>
+          <ul id="users-list" class="user-list" hidden></ul>
+          <nav id="users-pagination" class="collection-pagination" aria-label="Search results pagination" hidden>
+            <button id="users-previous" class="button button-secondary" type="button" disabled>
+              Previous
+            </button>
+            <span id="users-page" class="pagination-page">Page 1</span>
+            <button id="users-next" class="button button-secondary" type="button" disabled>
+              Next
+            </button>
+          </nav>
+        </section>
+      </div>
+
+      <footer class="site-footer">A little space for what you love.</footer>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fff9fb">
+    <title>Collector profile · Online Pandora Collectors</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/user-profile.css">
+    <script src="../js/user-profile.js" defer></script>
+  </head>
+  <body>
+    <main class="page-shell public-profile">
+      <header class="site-header">
+        <a class="wordmark" href="../index.html" aria-label="Online Pandora Collectors home">
+          <span class="wordmark-mark" aria-hidden="true">OPC</span>
+          <span>online pandora collectors</span>
+        </a>
+        <nav class="site-header-links" aria-label="Main navigation">
+          <a class="header-note back-link" href="./users.html">Find collectors</a>
+          <a class="header-note back-link" href="../index.html">Home</a>
+        </nav>
+      </header>
+
+      <div class="dashboard">
+        <section class="account-card" aria-labelledby="page-title">
+          <p class="eyebrow">COLLECTOR PROFILE</p>
+          <h1 id="page-title"><span id="profile-username">Collector</span><span class="accent">.</span></h1>
+          <p class="intro">A little more about this member of our community.</p>
+          <p id="profile-status" class="status-message" role="status" aria-live="polite">
+            Loading profile…
+          </p>
+          <dl id="profile-details" class="user-details" hidden>
+            <div class="detail-row">
+              <dt>Username</dt>
+              <dd id="profile-username-detail"></dd>
+            </div>
+            <div class="detail-row">
+              <dt>Account ID</dt>
+              <dd id="profile-user-id"></dd>
+            </div>
+            <div class="detail-row">
+              <dt>Member since</dt>
+              <dd id="profile-created-at"></dd>
+            </div>
+          </dl>
+        </section>
+
+        <section id="profile-collections" class="collection-panel profile-collections" aria-labelledby="collections-title" hidden>
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">THEIR LIBRARY</p>
+              <h2 id="collections-title">Collections</h2>
+            </div>
+          </div>
+          <p id="collections-status" class="collection-status" role="status" aria-live="polite">
+            Loading collections…
+          </p>
+          <ul id="collections-list" class="collection-list" hidden></ul>
+          <nav id="collections-pagination" class="collection-pagination" aria-label="Collections pagination" hidden>
+            <button id="collections-previous" class="button button-secondary" type="button" disabled>
+              Previous
+            </button>
+            <span id="collections-page" class="pagination-page">Page 1</span>
+            <button id="collections-next" class="button button-secondary" type="button" disabled>
+              Next
+            </button>
+          </nav>
+        </section>
+      </div>
+
+      <footer class="site-footer">A little space for what you love.</footer>
+    </main>
+  </body>
+</html>

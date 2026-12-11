@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fff9fb">
+    <title>Browse collections · Online Pandora Collectors</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <script src="../js/collections.js" defer></script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="site-header">
+        <a class="wordmark" href="../index.html" aria-label="Online Pandora Collectors home">
+          <span class="wordmark-mark" aria-hidden="true">OPC</span>
+          <span>online pandora collectors</span>
+        </a>
+        <nav class="site-header-links" aria-label="Main navigation">
+          <a class="header-note back-link" href="./items.html">Browse items</a>
+          <a class="header-note back-link" href="./users.html">Find collectors</a>
+          <a class="header-note back-link" href="../index.html">Home</a>
+        </nav>
+      </header>
+
+      <div class="collection-detail">
+        <section class="collection-items-panel" aria-labelledby="page-title">
+          <p class="eyebrow">COMMUNITY LIBRARY</p>
+          <h1 id="page-title">Browse collections<span class="accent">.</span></h1>
+          <p class="intro">Search public collections and see what others are collecting.</p>
+
+          <form id="collection-search-form" class="item-search-form collection-search-form" role="search">
+            <div class="collection-search-controls">
+              <label class="sr-only" for="collection-search">Search by collection name</label>
+              <input
+                id="collection-search"
+                name="name"
+                type="search"
+                placeholder="Search collection names"
+                autocomplete="off"
+              >
+              <button id="collection-search-button" class="button" type="submit">Search</button>
+              <button
+                id="collection-filters-button"
+                class="button button-secondary"
+                type="button"
+                aria-expanded="false"
+                aria-controls="collection-filters"
+              >Filters</button>
+            </div>
+            <div id="collection-filters" class="collection-filters" hidden>
+              <div class="collection-filter-option">
+                <input id="username-filter-enabled" type="checkbox">
+                <label for="username-filter-enabled">Username</label>
+              </div>
+              <label class="collection-filter-label" for="collection-username">Collection owner</label>
+              <input
+                id="collection-username"
+                name="username"
+                type="search"
+                placeholder="Search by username"
+                autocomplete="off"
+                disabled
+              >
+            </div>
+          </form>
+
+          <p id="collections-status" class="collection-status" role="status" aria-live="polite">
+            Loading collections…
+          </p>
+          <ul id="collections-list" class="collection-list" hidden></ul>
+          <nav id="collections-pagination" class="collection-pagination" aria-label="Search results pagination" hidden>
+            <button id="collections-previous" class="button button-secondary" type="button" disabled>
+              Previous
+            </button>
+            <span id="collections-page" class="pagination-page">Page 1</span>
+            <button id="collections-next" class="button button-secondary" type="button" disabled>
+              Next
+            </button>
+          </nav>
+        </section>
+      </div>
+
+      <footer class="site-footer">A little space for what you love.</footer>
+    </main>
+  </body>
+</html>

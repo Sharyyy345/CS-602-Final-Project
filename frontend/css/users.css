@@ -1,0 +1,56 @@
+.user-search-panel {
+  margin-top: 20px;
+}
+
+.user-list {
+  margin: 18px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+  list-style: none;
+}
+
+.user-list[hidden] {
+  display: none;
+}
+
+.user-card {
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+.user-card-link {
+  display: block;
+  padding: 16px;
+  border: 1px solid var(--pink-border);
+  border-radius: 10px;
+  background: var(--white);
+  color: inherit;
+  text-decoration: none;
+  transition: border-color 140ms ease, box-shadow 140ms ease;
+}
+
+.user-card-link:hover {
+  border-color: var(--rose);
+  box-shadow: 0 6px 18px var(--shadow);
+}
+
+.user-card-link:focus-visible {
+  outline: 3px solid rgba(166, 79, 112, 0.55);
+  outline-offset: 3px;
+}
+
+.user-card h2 {
+  margin: 0;
+  color: var(--ink);
+  font-size: 16px;
+  font-weight: 650;
+  overflow-wrap: anywhere;
+}
+
+.user-card p {
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-size: 13px;
+}

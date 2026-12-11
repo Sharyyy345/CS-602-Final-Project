@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fff9fb">
+    <title>Browse items · Online Pandora Collectors</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <script src="../js/items.js" defer></script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="site-header">
+        <a class="wordmark" href="../index.html" aria-label="Online Pandora Collectors home">
+          <span class="wordmark-mark" aria-hidden="true">OPC</span>
+          <span>online pandora collectors</span>
+        </a>
+        <nav class="site-header-links" aria-label="Main navigation">
+          <a class="header-note back-link" href="./collections.html">Browse collections</a>
+          <a class="header-note back-link" href="./users.html">Find collectors</a>
+          <a class="header-note back-link" href="../index.html">Home</a>
+        </nav>
+      </header>
+
+      <div class="collection-detail">
+        <section class="collection-items-panel" aria-labelledby="page-title">
+          <p class="eyebrow">ITEM CATALOG</p>
+          <h1 id="page-title">Browse items<span class="accent">.</span></h1>
+          <p class="intro">Search the available items and explore the results.</p>
+
+          <form id="item-search-form" class="item-search-form" role="search">
+            <label class="sr-only" for="item-search">Search by item name</label>
+            <input
+              id="item-search"
+              name="official_name"
+              type="search"
+              placeholder="Search item names"
+              autocomplete="off"
+            >
+            <button id="item-search-button" class="button" type="submit">Search</button>
+          </form>
+
+          <p id="items-status" class="collection-status" role="status" aria-live="polite">
+            Loading items…
+          </p>
+          <ul id="items-list" class="collection-item-list" hidden></ul>
+          <nav id="items-pagination" class="collection-pagination" aria-label="Search results pagination" hidden>
+            <button id="items-previous" class="button button-secondary" type="button" disabled>
+              Previous
+            </button>
+            <span id="items-page" class="pagination-page">Page 1</span>
+            <button id="items-next" class="button button-secondary" type="button" disabled>
+              Next
+            </button>
+          </nav>
+        </section>
+      </div>
+
+      <footer class="site-footer">A little space for what you love.</footer>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,13 @@
+.public-profile .account-card {
+  width: min(100%, 680px);
+  margin-bottom: 20px;
+}
+
+.profile-collections {
+  width: min(100%, 680px);
+  margin: 0 auto;
+}
+
+.profile-collections[hidden] {
+  display: none;
+}

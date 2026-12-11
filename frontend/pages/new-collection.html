@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fff9fb">
+    <title>New collection</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <script src="../js/new-collection.js" defer></script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="site-header">
+        <a class="wordmark" href="../index.html" aria-label="Online Pandora Collectors home">
+          <span class="wordmark-mark" aria-hidden="true">OPC</span>
+          <span>online pandora collectors</span>
+        </a>
+        <nav class="site-header-links" aria-label="Main navigation">
+          <a class="header-note back-link" href="./account.html">Back to your account</a>
+          <a class="header-note back-link" href="./users.html">Find collectors</a>
+        </nav>
+      </header>
+
+      <section class="account-card new-collection-card" aria-labelledby="page-title">
+        <p class="eyebrow">YOUR LIBRARY</p>
+        <h1 id="page-title">New collection<span class="accent">.</span></h1>
+        <p class="intro">Give your collection a name and a description.</p>
+
+        <form id="new-collection-form" class="collection-create-form">
+          <label for="collection-name">Name</label>
+          <input
+            id="collection-name"
+            name="name"
+            type="text"
+            maxlength="255"
+            autocomplete="off"
+            required
+          >
+
+          <label for="collection-description">Description</label>
+          <textarea
+            id="collection-description"
+            name="description"
+            rows="5"
+          ></textarea>
+
+          <p id="create-status" class="form-error" role="status" aria-live="polite"></p>
+          <div class="collection-edit-actions">
+            <button id="save-collection-button" class="button" type="submit">
+              Save collection
+            </button>
+            <a class="button button-secondary" href="./account.html">Discard</a>
+          </div>
+        </form>
+      </section>
+
+      <footer class="site-footer">A little space for what you love.</footer>
+    </main>
+  </body>
+</html>

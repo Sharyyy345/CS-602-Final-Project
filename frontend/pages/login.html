@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fff9fb">
+    <title>Sign in</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <script src="../js/login.js" defer></script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="site-header">
+        <a class="wordmark" href="../index.html" aria-label="Online Pandora Collectors home">
+          <span class="wordmark-mark" aria-hidden="true">OPC</span>
+          <span>online pandora collectors</span>
+        </a>
+        <nav class="site-header-links" aria-label="Main navigation">
+          <a class="header-note back-link" href="./collections.html">Browse collections</a>
+          <a class="header-note back-link" href="./items.html">Browse items</a>
+          <a class="header-note back-link" href="./users.html">Find collectors</a>
+          <span class="header-note">Welcome back</span>
+        </nav>
+      </header>
+
+      <section class="account-card login-card" aria-labelledby="page-title">
+        <p class="eyebrow">YOUR ACCOUNT</p>
+        <h1 id="page-title">Sign in<span class="accent">.</span></h1>
+        <p class="intro">Enter your email and password to continue.</p>
+
+        <form id="login-form" class="login-form">
+          <label for="email">Email address</label>
+          <input
+            id="email"
+            name="email"
+            type="email"
+            autocomplete="email"
+            placeholder="you@example.com"
+            required
+          >
+
+          <label for="password">Password</label>
+          <input
+            id="password"
+            name="password"
+            type="password"
+            autocomplete="current-password"
+            placeholder="Your password"
+            required
+          >
+
+          <p id="login-error" class="form-error" role="alert" aria-live="polite" hidden></p>
+          <button id="login-button" class="button" type="submit">Sign in</button>
+        </form>
+
+        <p class="intro">New here? <a class="back-link" href="./register.html">Create an account</a>.</p>
+      </section>
+      <footer class="site-footer">A little space for what you love.</footer>
+    </main>
+  </body>
+</html>

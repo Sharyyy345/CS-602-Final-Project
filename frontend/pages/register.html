@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fff9fb">
+    <title>Create an account</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <script src="../js/register.js" defer></script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="site-header">
+        <a class="wordmark" href="../index.html" aria-label="Online Pandora Collectors home">
+          <span class="wordmark-mark" aria-hidden="true">OPC</span>
+          <span>online pandora collectors</span>
+        </a>
+        <nav class="site-header-links" aria-label="Main navigation">
+          <a class="header-note back-link" href="./collections.html">Browse collections</a>
+          <a class="header-note back-link" href="./items.html">Browse items</a>
+          <a class="header-note back-link" href="./users.html">Find collectors</a>
+          <a class="header-note back-link" href="./login.html">Sign in</a>
+        </nav>
+      </header>
+
+      <section class="account-card login-card" aria-labelledby="page-title">
+        <p class="eyebrow">YOUR ACCOUNT</p>
+        <h1 id="page-title">Create an account<span class="accent">.</span></h1>
+        <p class="intro">Join the community to save and share your collections.</p>
+
+        <form id="register-form" class="login-form">
+          <label for="username">Username</label>
+          <input
+            id="username"
+            name="username"
+            type="text"
+            autocomplete="username"
+            placeholder="Choose a username"
+            required
+          >
+
+          <label for="email">Email address</label>
+          <input
+            id="email"
+            name="email"
+            type="email"
+            autocomplete="email"
+            placeholder="you@example.com"
+            required
+          >
+
+          <label for="password">Password</label>
+          <input
+            id="password"
+            name="password"
+            type="password"
+            autocomplete="new-password"
+            placeholder="Choose a password"
+            required
+          >
+
+          <p id="register-error" class="form-error" role="alert" aria-live="polite" hidden></p>
+          <button id="register-button" class="button" type="submit">Create account</button>
+        </form>
+
+        <p class="intro">Already have an account? <a class="back-link" href="./login.html">Sign in</a>.</p>
+      </section>
+      <footer class="site-footer">A little space for what you love.</footer>
+    </main>
+  </body>
+</html>
